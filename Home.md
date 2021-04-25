@@ -15,7 +15,12 @@ Schema of the PostgresQL database
 API routes that return JSON and that will be used by the frontend routes for
 accessing the database from the backend
 
+## [Frontend Routes]
+
+Front end paths for different React components  
+
 
 [Feature List]: ./MVP-Feature-List
 [Database Schema]: ./database-schema
 [API Documentation]: ./api-documentation
+[Frontend Routes]: ./frontend-routes
