@@ -1,6 +1,6 @@
 # API-Routes
 
-This web app uses the following API routes to return data and update the redux store. 
+This web app uses the following API routes to return data from the database and update the redux store. 
 
 ## Users
 
@@ -15,6 +15,9 @@ This web app uses the following API routes to return data and update the redux s
 * Log Out
 
   * `DELETE /session/logout`
+* Get all users
+  
+  * `GET /users
 
 ## Restaurants
 
