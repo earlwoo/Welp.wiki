@@ -10,6 +10,9 @@
 | lastName    | String    | Not Null              |
 | email       | String    | Not Null, Unique      |
 | hashedPassword|String   | Not Null              |
+| city        |String     |                       |
+| state       |String     |                       |
+| avatar      |String     |                       |
 | created_at  | dateTime  | Not Null              |
 | updated_at  | dateTime  | Not Null              |
 
@@ -20,13 +23,14 @@
 | id           | Integer   | Not Null, Primary Key |
 | name         | String    | Not Null              |
 | imageUrl     | String    | Not Null              |
-| url          | String    | Not Null              |
+| photos       | Text      |                       |
 | transactions | Array     |                       |
 | catgories    | Text      | Not Null              |
 | rating       | Integer   |                       |
 | price        | String    |                       |
 | location     | Text      | Not Null              |
 | phoneNum     | String    | Not Null              |
+| coordinates  | Text      | Not Null              |
 | created_at   | dateTime  | Not Null              |
 | updated_at   | dateTime  | Not Null              |
 
