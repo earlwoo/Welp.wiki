@@ -1,14 +1,16 @@
 # User-facing routes
-## `/restaurants`
+## `/`
 ### Front-page
 This page displays a list of restaurants
 * `GET /api/restaurants`
-## `/restaurants/:restId`
+* `GET /api/users`
+* `POST /api/session`
+## `/:restId`
 This page displays a business page for a specific restaurant
 ### Review section
-* `GET /api/review`
+* `GET /api/reviews`
 * `POST /api/reviews`
-## `/restaurants/:restId`
+## `/:restId`
 The review section will be displayed beneath the specific restaurant's information
 
 
