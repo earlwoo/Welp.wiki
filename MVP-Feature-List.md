@@ -21,7 +21,7 @@
 ## 5. Search
     
 * Visitors can search for restaurants 
-* Logged in users have the ability to search by includes and does not include.
+* Logged in users have the ability to search with live time results
 
 ## 6. Production README
     
@@ -38,3 +38,4 @@
    
 * Implement a more detailed search
 * Show a profile page for the user
+* Google maps to show restaurant location
